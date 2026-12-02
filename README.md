@@ -59,14 +59,22 @@ Parallel to competitive programming, I specialize in **Backend Development** usi
 
 </details>
 ---
-
 ### 📊 Activity Stats
 <div align="center">
- <img src="https://github-readme-stats.vercel.app/api?username=ayat987&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayat987&layout=compact&theme=tokyonight&hide_border=true" height="150" />
-  <img src="https://streak-stats.demolab.com?user=ayat987&theme=tokyonight&hide_border=true" height="150" />
+  <img
+    src="https://raw.githubusercontent.com/ayat987/ayat987/main/profile-summary-card-output/tokyonight/3-stats.svg"
+    height="170"
+  />
+  <img
+    src="https://raw.githubusercontent.com/ayat987/ayat987/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg"
+    height="170"
+  />
+  <br/>
+  <img
+    src="https://streak-stats.demolab.com?user=ayat987&theme=tokyonight&hide_border=true"
+    height="170"
+  />
 </div>
-
 ---
 ---
 
