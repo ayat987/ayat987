@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Char-Al/char-al/master/puzzle.jpg" width="100%" height="150" style="object-fit: cover; border-radius: 10px;" />
-  
+ <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=Keep%20Coding&fontSize=35&fontColor=ffffff" width="100%" />  
   <h1>Hi there, I'm Ayat Osama 👋</h1>
   <p><b>Computer Science Student | Competitive Programmer | Coach @ ICPC Benha</b></p>
 </div>
@@ -59,22 +58,12 @@ Parallel to competitive programming, I specialize in **Backend Development** usi
 
 </details>
 ---
+
 ### 📊 Activity Stats
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/ayat987/ayat987/main/profile-summary-card-output/tokyonight/3-stats.svg"
-    height="170"
-  />
-  <img
-    src="https://raw.githubusercontent.com/ayat987/ayat987/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg"
-    height="170"
-  />
-  <br/>
-  <img
-    src="https://streak-stats.demolab.com?user=ayat987&theme=tokyonight&hide_border=true"
-    height="170"
-  />
+  <img src="https://streak-stats.demolab.com?user=ayat987&theme=tokyonight&hide_border=true" height="150" />
 </div>
+
 ---
 ---
 
