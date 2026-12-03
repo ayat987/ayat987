@@ -1,7 +1,7 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=Keep%20Coding&fontSize=35&fontColor=ffffff" width="100%" />
  <h1>Hi there, I'm Ayat Osama 👋</h1>
- <p><b>Computer Science Student | Competitive Programmer | Coach @ ICPC Benha</b></p>
+ <p><b>Backend Developer |Computer Science Student | Competitive Programmer | Coach @ ICPC Benha</b></p>
 </div>
 
 ---
