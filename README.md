@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:6C4AB6,50:9B72CF,100:4B3F72&height=200&section=header&text=Ayat%20Osama&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Backend%20Developer%20%7C%20Problem%20Solver&descSize=18&descAlignY=65" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=Keep%20Coding&fontSize=35&fontColor=ffffff" width="100%" />
  <h1>Hi there, I'm Ayat Osama 👋</h1>
  <p><b>Computer Science Student | Competitive Programmer | Coach @ ICPC Benha</b></p>
 </div>
